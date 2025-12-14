@@ -1,0 +1,30 @@
+{
+  "name": "grpc-api-example",
+  "version": "1.0.0",
+  "description": "gRPC API with Protocol Buffers, streaming, and grpc-gateway",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "client": "node src/client.js",
+    "generate": "node scripts/generate.js"
+  },
+  "keywords": [
+    "grpc",
+    "protobuf",
+    "streaming",
+    "microservices"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@grpc/grpc-js": "^1.9.14",
+    "@grpc/proto-loader": "^0.7.10",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "grpc-tools": "^1.12.4"
+  }
+}
+

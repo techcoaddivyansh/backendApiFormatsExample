@@ -1,0 +1,35 @@
+{
+  "name": "graphql-api-example",
+  "version": "1.0.0",
+  "description": "GraphQL API with Apollo Server, subscriptions, directives, and JWT authentication",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "graphql",
+    "apollo",
+    "subscriptions",
+    "directives",
+    "jwt"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@apollo/server": "^4.9.5",
+    "@as-integrations/fastify": "^2.1.0",
+    "graphql": "^16.8.1",
+    "graphql-tag": "^2.12.6",
+    "jsonwebtoken": "^9.0.2",
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.3.1",
+    "fastify": "^4.24.3",
+    "graphql-subscriptions": "^2.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
+
